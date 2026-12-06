@@ -130,7 +130,7 @@ GEM
     erubi (1.13.1)
     globalid (1.5.0)
       activesupport (>= 6.1)
-    grape (3.3.5)
+    grape (4.1.0)
       activesupport (>= 7.2)
       dry-configurable (>= 1.0)
       dry-types (>= 1.1)
@@ -366,7 +366,7 @@ DEPENDENCIES
   capybara
   concurrent-ruby
   debug
-  grape (~> 3.3)
+  grape (~> 4.1)
   grape-swagger
   importmap-rails
   jbuilder
